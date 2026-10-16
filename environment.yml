@@ -1,0 +1,8 @@
+name: soft-project
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - bioconda::viennarna
+prefix: /home/nikola/anaconda3/envs/soft-project
