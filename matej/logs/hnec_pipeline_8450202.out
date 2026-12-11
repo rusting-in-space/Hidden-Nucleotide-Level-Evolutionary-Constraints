@@ -1,0 +1,28 @@
+##LiSC job info: the temporary directory of your job is also available read-only until 3 days after job end on the login nodes (login01/login02) under this path: /lisc/slurm/node-g09/tmp/slurm-8450202
+[15:07:25] project /lisc/data/scratch/cube/hidden_evoconst, branch matej
+[15:07:25] step 1: normalising line endings, IDs and excluded records
+[15:07:25]   HA: 150 -> 150 records
+[15:07:25]   NP: 150 -> 150 records
+[15:07:25]   NA: 150 -> 150 records
+[15:07:25] step 2: removing terminal stop codons
+[15:07:25]   HA: 1698 nt per record
+[15:07:25]   NP: 1494 nt per record
+[15:07:25]   NA: 1407 nt per record
+[15:07:25] step 3: translating (transeq)
+[15:07:26]   HA: 150 proteins
+[15:07:26]   NP: 150 proteins
+[15:07:26]   NA: 150 proteins
+[15:07:26] step 4: aligning proteins (MUSCLE, 16 threads)
+[15:07:43]   HA: 17 s, width 566
+[15:07:46]   NP: 3 s, width 498
+[15:07:54]   NA: 8 s, width 469
+[15:07:54] step 5: back-translating (trimAl)
+[15:07:54]   HA: width 1698
+[15:07:54]   NP: width 1494
+[15:07:54]   NA: width 1407
+[15:07:54] step 6: validating
+[15:07:55]   HA: OK  150 records, 566 aa / 1698 nt, 0 gaps
+[15:07:55]   NP: OK  150 records, 498 aa / 1494 nt, 0 gaps
+[15:07:55]   NA: OK  150 records, 469 aa / 1407 nt, 6 gaps
+[15:07:55] all segments passed
+[15:07:55] pipeline finished

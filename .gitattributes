@@ -1,0 +1,28 @@
+# Line-ending policy.
+#
+# The project is worked on from both macOS and Windows, so line endings have to
+# be pinned explicitly. This is not a cosmetic concern here: a CRLF line ending
+# already caused a silent data error once (see README.md, "Normalise the CDS" —
+# awk does not strip \r, which left 1699 nt instead of 1698 and appended a
+# stray X to every protein). A shell script checked out with CRLF also fails
+# outright on the cluster with "bad interpreter: /usr/bin/env bash^M".
+#
+# Text files: stored and checked out with LF on every platform.
+*.sh    text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+
+# Data files: git must not rewrite a single byte of these. The analysis makes
+# byte-level claims about them (the pipeline verifies that back-translation
+# reproduces the input CDS exactly), so their content has to be identical on
+# every machine and in every checkout.
+*.fasta -text
+*.afa   -text
+*.tsv   -text
+*.csv   -text
+*.txt   -text
+*.list  -text
+*.out   -text
+*.err   -text
